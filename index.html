@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Quiz App</title>
+    <!-- Import Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to our CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Page -->
+        <div id="start-page" class="view active">
+            <h1>Simple Quiz App</h1>
+            <p>Test your knowledge with these simple questions!</p>
+            <p>You have <strong>10 seconds</strong> for each question.</p>
+            <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Page -->
+        <div id="quiz-page" class="view">
+            <div class="header">
+                <div class="question-count">Question <span id="current-question-num">1</span> of <span id="total-questions-num">5</span></div>
+                <div class="timer">
+                    Time Left: <span id="time-left">10</span>s
+                </div>
+            </div>
+            
+            <h2 id="question-text">Question goes here</h2>
+            
+            <div id="options-container" class="options">
+                <!-- Options will be injected correctly here via JS -->
+            </div>
+            
+            <div class="footer">
+                <button id="next-btn" class="btn primary-btn hidden">Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Page -->
+        <div id="result-page" class="view">
+            <h1>Quiz Completed!</h1>
+            
+            <div class="score-container">
+                <div class="score-card">
+                    <h3>Total Score</h3>
+                    <p id="total-score" class="score-value">0</p>
+                </div>
+                <div class="score-details">
+                    <p class="correct">Correct Answers: <span id="correct-answers">0</span></p>
+                    <p class="wrong">Wrong Answers: <span id="wrong-answers">0</span></p>
+                </div>
+            </div>
+
+            <button id="restart-btn" class="btn primary-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <!-- Link to our JS file -->
+    <script src="script.js"></script>
+</body>
+</html>
